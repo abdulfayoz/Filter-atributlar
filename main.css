@@ -1,0 +1,25 @@
+body {
+  background-color: black;
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+}
+
+img {
+  transition: all 0.3s ease;
+  /* filter: none; */
+  /* filter: blur(70px); */
+  /* filter: brightness(30%); */
+  /* filter: contrast(9000%); */
+  /* filter: grayscale(); */
+  /* filter: hue-rotate(145deg); */
+  /* filter: invert(); */
+  /* filter: opacity(0.4); */
+  /* filter: saturate(600%); */
+  /* filter: sepia(); */
+}
+
+img:hover {
+  filter: none;
+}
